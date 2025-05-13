@@ -1,8 +1,8 @@
-## 📝 Overview
+## Overview
 
 This device acts as a sound controller that connects via **Wi-Fi** and receives commands to play audio. It receives instructions from a backend server via **WebSocket (TCP)** and also receive other sound command from other devices using **UDP**.
 
-### ✅ Input
+### Input
 - **Wi-Fi**
 
 ### 🔊 Output
@@ -10,7 +10,7 @@ This device acts as a sound controller that connects via **Wi-Fi** and receives 
 
 ---
 
-## 🎯 Main Responsibilities
+## Main Responsibilities
 
 The device serves as a controller with the following primary tasks:
 
@@ -20,7 +20,7 @@ The device serves as a controller with the following primary tasks:
 
 ---
 
-## 📦 Command Format
+## Command Format
 
 The controller expects commands in the following JSON format:
 
