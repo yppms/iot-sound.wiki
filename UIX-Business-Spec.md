@@ -1,5 +1,3 @@
-## Overview
-
 ## Initial Screen
 
 The initial screen must clearly indicate the current connection status:
