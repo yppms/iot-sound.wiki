@@ -5,7 +5,7 @@ This device acts as a sound controller that connects via **Wi-Fi** and receives 
 ### Input
 - **Wi-Fi**
 
-### 🔊 Output
+### Output
 - **Sound**
 
 ---
