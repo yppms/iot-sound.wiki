@@ -1,1 +1,0 @@
-Build release Android APK available on: https://drive.google.com/drive/folders/1foNJscIgSQ-kxBBncJkCaOwoxWVMgh_r?usp=sharing
